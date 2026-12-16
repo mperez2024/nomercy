@@ -1341,7 +1341,7 @@ section {
   color: #a49b89;
 }
 .contact .php-email-form input:focus, .contact .php-email-form textarea:focus {
-  border-color: #cda45e;
+  border-color: #cc0505;
 }
 .contact .php-email-form input {
   height: 44px;
