@@ -1447,7 +1447,7 @@ section {
 }
 #footer .footer-top .footer-links ul i {
   padding-right: 2px;
-  color: #cda45e;
+  color: #cc0505;
   font-size: 18px;
   line-height: 1;
 }
@@ -1466,7 +1466,7 @@ section {
   line-height: 1;
 }
 #footer .footer-top .footer-links ul a:hover {
-  color: #cda45e;
+  color: #cc0505;
 }
 #footer .footer-top .footer-newsletter form {
   margin-top: 30px;
