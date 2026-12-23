@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Show No Mercy | Contact | Oversized Boxy Streetwear &amp; Rhinestone Apparel in Bayamón, PR.</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter -->
+   <link rel="shortcut icon" href="assets/img/apple-touch-icon.png">	
+   <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+<!-- Developed by: Miguel Perez Velazquez 
+       V.1.0.3
+       2016
+       Curriculum Vitae -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Full-page background using the industrial facility image with a polished fallback gradient */
+    body.facility-bg {
+      background-color: #1e293b;
+      background-image:
+        url('assets/img/hero-bg.jpg'),
+        linear-gradient(135deg, #334155 0%, #1e293b 50%, #0f172a 100%);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+    }
+
+    /* Subtle fade & slide animation for view transitions */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-slide {
+      animation: fadeSlideUp 0.35s ease-out forwards;
+    }
+
+    /* Smooth spinner animation for loading state */
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+    .spinner {
+      animation: spin 0.75s linear infinite;
+    }
+  </style>
+</head>
+<body class="facility-bg min-h-screen text-white font-sans antialiased flex items-center justify-center p-4 sm:p-6 lg:p-10 relative">
+
+  <!-- Main Card Container -->
+  <main class="relative z-10 w-full max-w-2xl">
+    <!-- Transparent main card surface -->
+    <div class="bg-transparent rounded-2xl shadow-xl border border-white/25 overflow-hidden">
+
+      <!-- Card Header -->
+      <header class="px-6 pt-8 pb-6 sm:px-10 sm:pt-10 border-b border-white/20 bg-transparent">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-100 text-xs font-medium mb-4 border border-indigo-300/30">
+          <span class="w-1.5 h-1.5 rounded-full bg-indigo-300" aria-hidden="true"></span>
+          <script>
+          const now = new Date();
+          const daysOfWeek = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+          const dayName = daysOfWeek[now.getDay()];
+          const months = [
+            "January", "February", "March", "April", "May", "June",
+            "July", "August", "September", "October", "November", "December"
+          ];
+          const monthName = months[now.getMonth()];
+          const day = now.getDate();
+          const year = now.getFullYear();
+
+          document.write(dayName + ", " + monthName + " " + day + ", " + year + ".");
+        </script>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white drop-shadow-sm">
+          Get in Touch
+        </h1>
+        <p class="mt-2 text-sm sm:text-base text-slate-100/90 drop-shadow-sm">
+          If you have any questions, please fill out the form below, and Show No Mercy will get in touch with you.
+        </p>
+      </header>
+
+      <!-- Form View -->
+      <section id="form-section" class="px-6 py-6 sm:px-10 sm:py-8">
+        <form
+          id="contact-form"
+          action="https://formspree.io/f/xpprlwyl"
+          method="POST"
+          novalidate
+          class="space-y-6"
+        >
+
+          <!-- Two-column row for Name & Email on larger screens -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Full Name -->
+            <div>
+              <label for="fullName" class="block text-sm font-medium text-white mb-1.5 drop-shadow-sm">
+                Full Name <span class="text-rose-400" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                autocomplete="name"
+                required
+                placeholder="Name"
+                aria-describedby="fullName-error"
+                class="w-full rounded-xl border border-white/35 bg-white/95 px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/20"
+              />
+              <p id="fullName-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
+            </div>
+
+            <!-- Email Address -->
+            <div>
+              <label for="email" class="block text-sm font-medium text-white mb-1.5 drop-shadow-sm">
+                Email Address <span class="text-rose-400" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                placeholder="email@example.com"
+                aria-describedby="email-error"
+                class="w-full rounded-xl border border-white/35 bg-white/95 px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/20"
+              />
+              <p id="email-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
+            </div>
+          </div>
+
+          <!-- Two-column row for Phone & Subject -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Phone Number -->
+            <div>
+              <label for="phone" class="block text-sm font-medium text-white mb-1.5 drop-shadow-sm">
+                Phone Number <span id="phone-badge" class="text-slate-200 font-normal">(optional)</span>
+              </label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                placeholder="+1 (787) 123-4567"
+                aria-describedby="phone-error"
+                class="w-full rounded-xl border border-white/35 bg-white/95 px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/20"
+              />
+              <p id="phone-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
+            </div>
+
+            <!-- Subject / Inquiry Type -->
+            <div>
+              <label for="subject" class="block text-sm font-medium text-white mb-1.5 drop-shadow-sm">
+                Subject / Inquiry Type
+              </label>
+              <div class="relative">
+                <select
+                  id="subject"
+                  name="subject"
+                  class="w-full appearance-none rounded-xl border border-white/35 bg-white/95 px-4 py-2.5 pr-10 text-sm text-slate-900 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/20"
+                >
+                  <option value="Shipment">Shipment</option>
+                  <option value="Price">Price</option>
+                  <option value="Picked up">Picked up</option>
+                  <option value="Other">Other</option>
+                </select>
+                <!-- Custom Dropdown Chevron -->
+                <svg
+                  class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Preferred Contact Method (Radio Buttons) -->
+          <fieldset>
+            <legend class="block text-sm font-medium text-white mb-2 drop-shadow-sm">
+              Preferred Contact Method
+            </legend>
+            <div class="grid grid-cols-2 gap-3">
+              <label
+                class="flex items-center gap-3 rounded-xl border border-white/30 bg-slate-950/35 px-4 py-3 cursor-pointer transition hover:border-white/50 has-[:checked]:border-indigo-400 has-[:checked]:bg-indigo-500/30"
+              >
+                <input
+                  type="radio"
+                  name="contactMethod"
+                  value="Email"
+                  checked
+                  class="h-4 w-4 text-indigo-500 border-slate-300 focus:ring-indigo-500"
+                />
+                <span class="text-sm font-medium text-white">Email</span>
+              </label>
+
+              <label
+                class="flex items-center gap-3 rounded-xl border border-white/30 bg-slate-950/35 px-4 py-3 cursor-pointer transition hover:border-white/50 has-[:checked]:border-indigo-400 has-[:checked]:bg-indigo-500/30"
+              >
+                <input
+                  type="radio"
+                  name="contactMethod"
+                  value="Phone"
+                  class="h-4 w-4 text-indigo-500 border-slate-300 focus:ring-indigo-500"
+                />
+                <span class="text-sm font-medium text-white">Phone</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Message Textarea -->
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label for="message" class="block text-sm font-medium text-white drop-shadow-sm">
+                Message <span class="text-rose-400" aria-hidden="true">*</span>
+              </label>
+              <span id="char-count" class="text-xs text-slate-200">0 / 1000</span>
+            </div>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              maxlength="1000"
+              required
+              placeholder="Insert Message..."
+              aria-describedby="message-error"
+              class="w-full rounded-xl border border-white/35 bg-white/95 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition resize-y focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/20"
+            ></textarea>
+            <p id="message-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
+          </div>
+
+          <!-- Submission Error Banner (hidden by default) -->
+          <div
+            id="form-error-banner"
+            class="hidden rounded-xl border border-rose-300/50 bg-rose-950/75 px-4 py-3 text-sm text-rose-100"
+            role="alert"
+          ></div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button
+              type="submit"
+              id="submit-btn"
+              class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-500/30 active:scale-[0.99] disabled:opacity-70 disabled:cursor-not-allowed"
+            >
+              <!-- Spinner (hidden by default) -->
+              <svg
+                id="btn-spinner"
+                class="hidden h-4 w-4 text-white spinner"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+              </svg>
+              <span id="btn-text">Send Message</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Confirmation / Summary View (hidden initially) -->
+      <section id="confirmation-section" class="hidden px-6 py-8 sm:px-10 sm:py-10 animate-fade-slide">
+        <div class="text-center mb-6">
+          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300 mb-4 border border-emerald-300/30">
+            <svg class="h-7 w-7" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Message Sent Successfully</h2>
+          <p class="mt-1.5 text-sm text-slate-200">
+            Thank you for reaching out. Here is a summary of your submission:
+          </p>
+        </div>
+
+        <!-- Summary Card -->
+        <dl id="submission-summary" class="rounded-xl bg-slate-950/45 border border-white/20 divide-y divide-white/15 text-sm mb-6">
+          <!-- Populated dynamically via JS -->
+        </dl>
+
+        <button
+          type="button"
+          id="reset-btn"
+          class="w-full inline-flex items-center justify-center rounded-xl border border-white/30 bg-white/15 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-white/25 focus:outline-none focus:ring-4 focus:ring-white/20"
+        >
+          Submit Another Response
+        </button>
+      </section>
+
+    </div>
+
+    <!-- Subtle Footer -->
+    <p class="text-center text-xs text-white/90 drop-shadow-sm mt-5">
+      Copyright &copy; <span id="year"></span>. Show No Mercy &bull;
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+  });
+</script> Protected with client-side validation &bull; Powered by: <a href="https://mperez2024.github.io/web2logic/" target="_blank" class="underline hover:text-white"> Web<sup>2</sup>Logic</a>
+    </p>
+  </main>
+
+  <script>
+    (function () {
+      const form = document.getElementById('contact-form');
+      const formSection = document.getElementById('form-section');
+      const confirmationSection = document.getElementById('confirmation-section');
+      const summaryContainer = document.getElementById('submission-summary');
+      const formErrorBanner = document.getElementById('form-error-banner');
+
+      const fullNameInput = document.getElementById('fullName');
+      const emailInput = document.getElementById('email');
+      const phoneInput = document.getElementById('phone');
+      const phoneBadge = document.getElementById('phone-badge');
+      const subjectSelect = document.getElementById('subject');
+      const messageInput = document.getElementById('message');
+      const charCount = document.getElementById('char-count');
+
+      const submitBtn = document.getElementById('submit-btn');
+      const btnSpinner = document.getElementById('btn-spinner');
+      const btnText = document.getElementById('btn-text');
+      const resetBtn = document.getElementById('reset-btn');
+
+      function setFormError(message) {
+        if (message) {
+          formErrorBanner.textContent = message;
+          formErrorBanner.classList.remove('hidden');
+        } else {
+          formErrorBanner.textContent = '';
+          formErrorBanner.classList.add('hidden');
+        }
+      }
+
+      // Helper to toggle inline error states with accessible aria attributes
+      function setError(input, errorId, message) {
+        const errorEl = document.getElementById(errorId);
+        if (!errorEl) return;
+
+        if (message) {
+          errorEl.textContent = message;
+          errorEl.classList.remove('hidden');
+          input.setAttribute('aria-invalid', 'true');
+          if (input.type !== 'checkbox') {
+            input.classList.remove('border-white/35', 'focus:border-indigo-500', 'focus:ring-indigo-500/20');
+            input.classList.add('border-rose-400', 'focus:border-rose-500', 'focus:ring-rose-500/20');
+          }
+        } else {
+          errorEl.textContent = '';
+          errorEl.classList.add('hidden');
+          input.removeAttribute('aria-invalid');
+          if (input.type !== 'checkbox') {
+            input.classList.remove('border-rose-400', 'focus:border-rose-500', 'focus:ring-rose-500/20');
+            input.classList.add('border-white/35', 'focus:border-indigo-500', 'focus:ring-indigo-500/20');
+          }
+        }
+      }
+
+      // Get selected preferred contact method
+      function getContactMethod() {
+        const checked = document.querySelector('input[name="contactMethod"]:checked');
+        return checked ? checked.value : 'Email';
+      }
+
+      // Update Phone badge when preferred contact method changes
+      function updatePhoneLabel() {
+        const method = getContactMethod();
+        if (method === 'Phone') {
+          phoneBadge.textContent = '*';
+          phoneBadge.className = 'text-rose-400';
+          phoneInput.setAttribute('required', 'required');
+        } else {
+          phoneBadge.textContent = '(optional)';
+          phoneBadge.className = 'text-slate-200 font-normal';
+          phoneInput.removeAttribute('required');
+        }
+      }
+
+      // Field validators
+      function validateFullName() {
+        const val = fullNameInput.value.trim();
+        if (!val) {
+          setError(fullNameInput, 'fullName-error', 'Please enter your full name.');
+          return false;
+        }
+        if (val.length < 2) {
+          setError(fullNameInput, 'fullName-error', 'Name must be at least 2 characters.');
+          return false;
+        }
+        setError(fullNameInput, 'fullName-error', '');
+        return true;
+      }
+
+      function validateEmail() {
+        const val = emailInput.value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+        if (!val) {
+          setError(emailInput, 'email-error', 'Please enter your email address.');
+          return false;
+        }
+        if (!emailRegex.test(val)) {
+          setError(emailInput, 'email-error', 'Please enter a valid email address.');
+          return false;
+        }
+        setError(emailInput, 'email-error', '');
+        return true;
+      }
+
+      function validatePhone() {
+        const val = phoneInput.value.trim();
+        const isPhonePreferred = getContactMethod() === 'Phone';
+        const phoneRegex = /^[+]?[\d\s\-().]{7,20}$/;
+
+        if (!val && isPhonePreferred) {
+          setError(phoneInput, 'phone-error', 'Please provide a phone number for your preferred contact method.');
+          return false;
+        }
+        if (val && !phoneRegex.test(val)) {
+          setError(phoneInput, 'phone-error', 'Please enter a valid phone number.');
+          return false;
+        }
+        setError(phoneInput, 'phone-error', '');
+        return true;
+      }
+
+      function validateMessage() {
+        const val = messageInput.value.trim();
+        if (!val) {
+          setError(messageInput, 'message-error', 'Please enter a message.');
+          return false;
+        }
+        if (val.length < 10) {
+          setError(messageInput, 'message-error', 'Message should be at least 10 characters.');
+          return false;
+        }
+        setError(messageInput, 'message-error', '');
+        return true;
+      }
+
+      // Real-time validation listeners
+      fullNameInput.addEventListener('blur', validateFullName);
+      fullNameInput.addEventListener('input', () => {
+        if (fullNameInput.getAttribute('aria-invalid')) validateFullName();
+      });
+
+      emailInput.addEventListener('blur', validateEmail);
+      emailInput.addEventListener('input', () => {
+        if (emailInput.getAttribute('aria-invalid')) validateEmail();
+      });
+
+      phoneInput.addEventListener('blur', validatePhone);
+      phoneInput.addEventListener('input', () => {
+        if (phoneInput.getAttribute('aria-invalid')) validatePhone();
+      });
+
+      messageInput.addEventListener('blur', validateMessage);
+      messageInput.addEventListener('input', () => {
+        charCount.textContent = `${messageInput.value.length} / 1000`;
+        if (messageInput.getAttribute('aria-invalid')) validateMessage();
+      });
+
+      document.querySelectorAll('input[name="contactMethod"]').forEach((radio) => {
+        radio.addEventListener('change', () => {
+          updatePhoneLabel();
+          validatePhone();
+        });
+      });
+
+      // Safely escape HTML when building the confirmation summary
+      function escapeHtml(text) {
+        const div = document.createElement('div');
+        div.textContent = text;
+        return div.innerHTML;
+      }
+
+      // Handle form submission via Formspree
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        setFormError('');
+
+        const isNameValid = validateFullName();
+        const isEmailValid = validateEmail();
+        const isPhoneValid = validatePhone();
+        const isMessageValid = validateMessage();
+
+        if (!isNameValid || !isEmailValid || !isPhoneValid || !isMessageValid) {
+          const firstInvalid = form.querySelector('[aria-invalid="true"]');
+          if (firstInvalid) firstInvalid.focus();
+          return;
+        }
+
+        // Loading state
+        submitBtn.disabled = true;
+        btnSpinner.classList.remove('hidden');
+        btnText.textContent = 'Sending...';
+
+        const payload = [
+          { label: 'Full Name', value: fullNameInput.value.trim() },
+          { label: 'Email Address', value: emailInput.value.trim() },
+          { label: 'Phone Number', value: phoneInput.value.trim() || 'Not provided' },
+          { label: 'Inquiry Type', value: subjectSelect.value },
+          { label: 'Preferred Contact', value: getContactMethod() },
+          { label: 'Message', value: messageInput.value.trim(), preserveLines: true },
+        ];
+
+        try {
+          const response = await fetch(form.action, {
+            method: form.method || 'POST',
+            headers: {
+              Accept: 'application/json',
+            },
+            body: new FormData(form),
+          });
+
+          if (!response.ok) {
+            let errorMessage = 'Something went wrong while sending your message. Please try again.';
+            try {
+              const errData = await response.json();
+              if (Array.isArray(errData.errors) && errData.errors.length > 0) {
+                errorMessage = errData.errors.map((err) => err.message).join(' ');
+              }
+            } catch (_) {
+              // Keep fallback message
+            }
+            setFormError(errorMessage);
+            return;
+          }
+
+          summaryContainer.innerHTML = payload
+            .map(
+              (item) => `
+              <div class="px-4 py-3 sm:grid sm:grid-cols-3 sm:gap-4">
+                <dt class="font-medium text-slate-300">${escapeHtml(item.label)}</dt>
+                <dd class="mt-1 text-white sm:col-span-2 sm:mt-0 ${item.preserveLines ? 'whitespace-pre-wrap break-words' : ''}">${escapeHtml(item.value)}</dd>
+              </div>`
+            )
+            .join('');
+
+          // Switch views
+          formSection.classList.add('hidden');
+          confirmationSection.classList.remove('hidden');
+        } catch (_) {
+          setFormError('Network error while sending your message. Please check your connection and try again.');
+        } finally {
+          submitBtn.disabled = false;
+          btnSpinner.classList.add('hidden');
+          btnText.textContent = 'Send Message';
+        }
+      });
+
+      // Reset form to submit another response
+      resetBtn.addEventListener('click', () => {
+        form.reset();
+        setFormError('');
+        charCount.textContent = '0 / 1000';
+        updatePhoneLabel();
+        [fullNameInput, emailInput, phoneInput, messageInput].forEach((el) => {
+          setError(el, `${el.id}-error`, '');
+        });
+        confirmationSection.classList.add('hidden');
+        formSection.classList.remove('hidden');
+        fullNameInput.focus();
+      });
+    })();
+  </script>
+</body>
+</html>
